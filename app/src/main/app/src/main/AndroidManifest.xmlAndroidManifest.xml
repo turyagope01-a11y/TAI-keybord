@@ -1,0 +1,19 @@
+# TAI Keyboard
+### The World in Your Keyboard
+
+TAI Keyboard is a multilingual Android keyboard project.
+
+## Planned Features
+- Bengali and English typing
+- Multilingual input
+- AI Translation
+- AI Writing Assistant
+- Smart suggestions
+- Custom themes and backgrounds
+- Emoji and clipboard
+- Privacy-focused design
+
+## Technology
+- Kotlin
+- Android InputMethodService
+- Android SDK
